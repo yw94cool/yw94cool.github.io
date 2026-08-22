@@ -130,6 +130,21 @@ Xiuxiao Yuan, Shiyu Chen, **Wei Yuan***, Yang Cai
 - ``ISPRS2021`` [Graph neural network based multi-feature fusion for building change detection](https://doi.org/10.5194/isprs-archives-XLIII-B3-2021-377-2021), **Wei Yuan**, Xiuxiao Yuan, Zipei Fan, Zhiling Guo, Xiaodan Shi, Jianya Gong, Ryosuke Shibasaki. <span style="color:red">(Oral)</span>
 - ``RS`` [Automatic building segmentation of aerial imagery using multi-constraint fully convolutional networks](https://doi.org/10.3390/rs10030407), Guangming Wu, Xiaowei Shao, Zhiling Guo, Qi Chen, **Wei Yuan**, Xiaodan Shi, Yongwei Xu, Ryosuke Shibasaki.
 
+## 🌊 Disaster-Related Assessment
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ISPRS</div><img src='images/rock.png' alt="sym" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+[Multi-source 3D point clouds fusion for potential rock mass hazard evaluation in high-steep rock slopes](https://doi.org/10.5194/isprs-archives-XLVIII-G-2025-1663-2025) \\
+**Wei Yuan**, Changqing Liu, Tianyi Wang, Bruno Adriano, Han Bao, Ryosuke Shibasaki, Shunichi Koshimura
+
+</div>
+</div>
+
+- ``ISPRS`` [Kinematic Characteristics and Risk Analysis of Potential Rockfall based on 3D Point Clouds](https://doi.org/10.5194/isprs-archives-XLIX-B4-2026-223-2026), **Wei Yuan**, Changqing Liu, Han Bao, Weihang Ran, Zhongyuan Yang, Xiuxiao Yuan, Ryosuke Shibasaki, Shunichi Koshimura.
+- ``ISPRS`` [Flood Depth Mapping from SAR Imagery Using CS-Mamba with DEM Sensitivity Analysis](https://doi.org/10.5194/isprs-annals-XI-3-2026-493-2026), Zhongyuan Yang, **Wei Yuan**, Weihang Ran, Changqing Liu, Bruno Adriano, Ryosuke Shibasaki, Shunichi Koshimura. <span style="color:red">(ISPRS WEC Kennert Torlegård Award)</span>
+- ``EFA`` [Quantitative identification and hazard assessment of potentially unstable rock masses along mountainous transportation corridors](https://doi.org/10.1016/j.engfailanal.2025.110273), Changqing Liu, Han Bao, Jingfeng Zhang, Jinghao Yang, Xuanyan Dong, Hengxing Lan, Shunichi Koshimura, **Wei Yuan***.
+- ``JRMGE`` [Intelligent characterization of discontinuities and heterogeneity evaluation of potential hazard sources in high-steep rock slope by TLS-UAV technology](https://doi.org/10.1016/j.jrmge.2025.03.023), Changqing Liu, 
+Han Bao, Tianyi Wang, Jingfeng Zhang, Hengxing Lan, Shengwen Qi, **Wei Yuan**, Shunichi Koshimura.
 
 ## 📊 Others
 
@@ -142,16 +157,15 @@ Xunping Wang, **Wei Yuan***.
 </div>
 </div>
 
-
 - ``IEEE TITS`` [MetaTraj: meta-learning for cross-scene cross-object trajectory prediction](http://doi.org/10.1109/TITS.2023.3299112), Xiaodan Shi, Haoran Zhang, **Wei Yuan**, Ryosuke Shibasaki.
 - ``SIGSPATIAL'22`` [Online trajectory prediction for metropolitan scale mobility digital twin](https://doi.org/10.1145/3557915.3561040), Zipei Fan, Xiaojie Yang, **Wei Yuan**, Renhe Jiang, Quanjun Chen, Xuan Song, Ryosuke Shibasaki.
 - ``ISPRS2022`` [Learning Social Compliant Multi-Modal Distributions of Human Path in Crowds](https://doi.org/10.5194/isprs-annals-V-4-2022-91-2022), Xiaodan Shi, Haoran Zhang, **Wei Yuan**, Dou Huang, Zhiling Guo, Ryosuke Shibasaki.  <span style="color:red">(Best Young Author Paper Award)</span>
 - ``IEEE TKDE`` [AISFuser: Encoding Maritime Graphical Representations with Temporal Attribute Modeling for Vessel Trajectory Prediction](http://doi.org/10.1109/TKDE.2025.3531770), Zhiwen Zhang, **Wei Yuan**, Zipei Fan, Xuan Song, Ryosuke Shibasaki.
-- ``JRMGE`` [Intelligent characterization of discontinuities and heterogeneity evaluation of potential hazard sources in high-steep rock slope by TLS-UAV technology](https://doi.org/10.1016/j.jrmge.2025.03.023), Changqing Liu, 
-Han Bao, Tianyi Wang, Jingfeng Zhang, Hengxing Lan, Shengwen Qi, **Wei Yuan**, Shunichi Koshimura.
+
 
 <span class='anchor' id='honors-and-awards'></span>
 # 🎖 Honors and Awards
+- *2026.07* ISPRS WEC Kennert Torlegård Award, _ISPRS 2026_, Toronto, Canada.
 - *2024.10* Best Young Researcher Award, _ISPRS Commission IV_, Perth, Australia.
 - *2022.07* Best Young Author paper award (co-authured), _ISPRS2022_, Nice, France. 
 - *2015.10* MEXT Scholarship (Ph.D.), The University of Tokyo. Tokyo, Japan.
