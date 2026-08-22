@@ -141,7 +141,7 @@ Xiuxiao Yuan, Shiyu Chen, **Wei Yuan***, Yang Cai
 </div>
 
 - ``ISPRS`` [Kinematic Characteristics and Risk Analysis of Potential Rockfall based on 3D Point Clouds](https://doi.org/10.5194/isprs-archives-XLIX-B4-2026-223-2026), **Wei Yuan**, Changqing Liu, Han Bao, Weihang Ran, Zhongyuan Yang, Xiuxiao Yuan, Ryosuke Shibasaki, Shunichi Koshimura.
-- ``ISPRS`` [Flood Depth Mapping from SAR Imagery Using CS-Mamba with DEM Sensitivity Analysis](https://doi.org/10.5194/isprs-annals-XI-3-2026-493-2026), Zhongyuan Yang, **Wei Yuan**, Weihang Ran, Changqing Liu, Bruno Adriano, Ryosuke Shibasaki, Shunichi Koshimura. <span style="color:red">(ISPRS WEC Kennert Torlegård Award)</span>
+- ``ISPRS`` [Flood Depth Mapping from SAR Imagery Using CS-Mamba with DEM Sensitivity Analysis](https://doi.org/10.5194/isprs-annals-XI-3-2026-493-2026), Zhongyuan Yang, **Wei Yuan***, Weihang Ran, Changqing Liu, Bruno Adriano, Ryosuke Shibasaki, Shunichi Koshimura. <span style="color:red">(ISPRS WEC Kennert Torlegård Award)</span>
 - ``EFA`` [Quantitative identification and hazard assessment of potentially unstable rock masses along mountainous transportation corridors](https://doi.org/10.1016/j.engfailanal.2025.110273), Changqing Liu, Han Bao, Jingfeng Zhang, Jinghao Yang, Xuanyan Dong, Hengxing Lan, Shunichi Koshimura, **Wei Yuan***.
 - ``JRMGE`` [Intelligent characterization of discontinuities and heterogeneity evaluation of potential hazard sources in high-steep rock slope by TLS-UAV technology](https://doi.org/10.1016/j.jrmge.2025.03.023), Changqing Liu, 
 Han Bao, Tianyi Wang, Jingfeng Zhang, Hengxing Lan, Shengwen Qi, **Wei Yuan**, Shunichi Koshimura.
