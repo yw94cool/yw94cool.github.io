@@ -166,6 +166,7 @@ Xunping Wang, **Wei Yuan***.
 <span class='anchor' id='honors-and-awards'></span>
 # 🎖 Honors and Awards
 - *2026.07* ISPRS WEC Kennert Torlegård Award, _ISPRS 2026_, Toronto, Canada.
+- *2026.07* MEXT Strategic Professional Development Program for Young Researchers-TI-FRIS Fellows, Tohoku University, Japan.
 - *2024.10* Best Young Researcher Award, _ISPRS Commission IV_, Perth, Australia.
 - *2022.07* Best Young Author paper award (co-authured), _ISPRS2022_, Nice, France. 
 - *2015.10* MEXT Scholarship (Ph.D.), The University of Tokyo. Tokyo, Japan.
