@@ -175,7 +175,8 @@ Xunping Wang, **Wei Yuan***.
 
 <span class='anchor' id='funded-projects'></span>
 # 💰 Funded Projects
-- *2026.09 - 2027.03*, AI-Agent-Assisted Construction of a Standardized Multimodal Dataset for Flood Depth Prediction, MEXT SPReAD 1000. <span style="color:red">(PI)</span>
+- *2026.09 - 2027.03*, Physics Constraints Aware 2D Semantic Perception and Rapid 3D Gaussian Splatting for Quantitative Urban Disaster Assessment , MEXT SPDPYR. <span style="color:red">(PI)</span>
+- *2026.07 - 2031.03*, AI-Agent-Assisted Construction of a Standardized Multimodal Dataset for Flood Depth Prediction, MEXT SPReAD 1000. <span style="color:red">(PI)</span>
 - *2025.06 - 2026.03*, Dynamic Assessment of Cascading Impacts of Flooding on Human Flows Using Big Mobility Data, Co-Creation Project of IRIDeS. <span style="color:red">(PI)</span>
 - *2025.06 - 2026.03*, Crowd Prediction and Simulation in Disaster Scenarios Based on Geographical Foundation Models, Co-Creation Project of IRIDeS. <span style="color:red">(PI)</span>
 - *2025.06 - 2026.03*, Citywide Digital Twin System for Human Moblity Simulation and Prediction underExtreme Weather, Co-Creation Project of IRIDeS. <span style="color:red">(PI)</span>
